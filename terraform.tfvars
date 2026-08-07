@@ -16,4 +16,9 @@ my_rgs = {
     name     = "rg-demo-003"
     location = "Central India"
   }
+  rg4 = {
+
+    name     = "rg-demo-004"
+    location = "Central India"
+  }
 }
